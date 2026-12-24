@@ -12,6 +12,15 @@
       "matchManagers": ["gomod"],
       "matchPackageNames": ["k8s.io/**", "sigs.k8s.io/**"],
       "groupName": "kubernetes"
+    },
+    {
+      "description": "nix-update moves the flake's vendorHash along with go.mod",
+      "matchManagers": ["gomod"],
+      "postUpgradeTasks": {
+        "commands": ["nix-update --flake --version=skip default"],
+        "fileFilters": ["flake.nix"],
+        "executionMode": "branch"
+      }
     }
   ]
 }
