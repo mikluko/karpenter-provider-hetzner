@@ -47,7 +47,7 @@
         (pkgs.buildGoModule.override { go = goFor pkgs; }) {
           pname = "karpenter-provider-hetzner";
           inherit version src;
-          vendorHash = "sha256-VKzhCIyxDs06jNdJ9dsxYDaeXGCv/itT8lVtnIOqT84=";
+          vendorHash = "sha256-S1LTxTchT8i5V6E1nPBOcmTL7ftBCSrZzdYOVlqoKcU=";
           subPackages = [ "cmd/controller" ];
           env.CGO_ENABLED = "0";
           ldflags = [
